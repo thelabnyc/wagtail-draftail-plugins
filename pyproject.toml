@@ -24,7 +24,7 @@ Repository = "https://gitlab.com/thelabnyc/wagtail-draftail-plugins"
 [dependency-groups]
 dev = [
     "ruff (>=0.17.8)",
-    "tox>=4.71.0",
+    "tox>=4.71.1",
     "mypy (>=2.5.0,<3)",
     "django-stubs (>=5.2.9,<7)",
     "tox-uv>=1.40.1",
